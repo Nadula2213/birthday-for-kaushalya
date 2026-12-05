@@ -1,0 +1,1 @@
+Place your photo files in this folder, then update the gallery in index.html. See README.txt.
